@@ -1,5 +1,7 @@
 # ForestFires-Visual-Analysis
 
+**[Open in the browser](https://zack7891.github.io/ForestFires-Visual-Analysis/)**
+
 Visual analysis of forest fire counts in the Brazilian Amazon by year and state.
 
 ## What's here
